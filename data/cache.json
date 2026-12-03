@@ -1,39 +1,39 @@
 {
   "0050": {
-    "price": null,
+    "price": 99.2,
     "exDate": "2026/07/21",
     "payDate": "2026/08/10",
     "perUnit": 0.6,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "0056": {
-    "price": 48.02,
+    "price": 48.99,
     "exDate": "2026/10/22",
     "payDate": "2026/11/11",
     "perUnit": 1.72,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "00878": {
-    "price": 29.54,
+    "price": 29.77,
     "exDate": "2026/11/17",
     "payDate": "2026/12/11",
     "perUnit": 1.25,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "00919": {
-    "price": 28.63,
+    "price": 28.65,
     "exDate": "2026/09/16",
     "payDate": "2026/10/15",
     "perUnit": 1.1,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "00953B": {
     "price": 9.59,
@@ -42,7 +42,7 @@
     "perUnit": 0.067,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "00984D": {
     "price": 9.57,
@@ -51,34 +51,34 @@
     "perUnit": 0.085,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "00937B": {
-    "price": 14.15,
+    "price": 14.2,
     "exDate": "2026/12/16",
     "payDate": "2026/12/11",
     "perUnit": 0.072,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "00933B": {
-    "price": 15.62,
+    "price": 15.66,
     "exDate": "2026/12/16",
     "payDate": "2026/12/11",
     "perUnit": 0.073,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "00687B": {
-    "price": 27.35,
+    "price": 27.4,
     "exDate": "2026/12/16",
     "payDate": "2027/01/12",
     "perUnit": 0.331,
     "isEstimated": false,
     "currency": "TWD",
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "QQQI": {
     "price": 49.75,
@@ -87,8 +87,8 @@
     "perUnit": 0.584,
     "isEstimated": false,
     "currency": "USD",
-    "fxRate": 32.98,
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "fxRate": 32.963,
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   },
   "CLOZ": {
     "price": 25.98,
@@ -97,7 +97,7 @@
     "perUnit": 0.16275,
     "isEstimated": false,
     "currency": "USD",
-    "fxRate": 32.98,
-    "updatedAt": "2026-12-03T01:28:42.002Z"
+    "fxRate": 32.963,
+    "updatedAt": "2026-12-03T06:03:51.854Z"
   }
 }
